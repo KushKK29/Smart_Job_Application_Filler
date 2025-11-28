@@ -1,0 +1,5 @@
+{
+  "name": "AutoRes - Intelligent Resume Parser",
+  "description": "A smart resume parser that extracts data from PDFs to auto-fill job applications, featuring a memory system that learns new fields over time.",
+  "requestFramePermissions": []
+}
